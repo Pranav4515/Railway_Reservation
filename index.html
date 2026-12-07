@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Railway Reservation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Railway Reservation</h1>
+        <p>Book your journey with ease</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#booking">Book Ticket</a>
+        <a href="#about">About</a>
+    </nav>
+
+    <section class="hero" id="home">
+        <h2>Welcome to Indian Railways</h2>
+        <p>Plan your journey and book your tickets easily.</p>
+    </section>
+
+    <section class="booking" id="booking">
+        <h2>Book Your Train Ticket</h2>
+
+        <form id="bookingForm">
+
+            <label>Passenger Name</label>
+            <input type="text" id="name" placeholder="Enter your name" required>
+
+            <label>From</label>
+            <input type="text" id="from" placeholder="Source station" required>
+
+            <label>To</label>
+            <input type="text" id="to" placeholder="Destination station" required>
+
+            <label>Journey Date</label>
+            <input type="date" id="date" required>
+
+            <label>Class</label>
+            <select id="class">
+                <option value="Sleeper">Sleeper</option>
+                <option value="AC 3 Tier">AC 3 Tier</option>
+                <option value="AC 2 Tier">AC 2 Tier</option>
+                <option value="AC First Class">AC First Class</option>
+            </select>
+
+            <button type="submit">Book Ticket</button>
+
+        </form>
+
+        <div id="result"></div>
+    </section>
+
+    <section class="about" id="about">
+        <h2>About Us</h2>
+        <p>
+            Railway Reservation is a simple online platform
+            that allows passengers to book their train journeys.
+        </p>
+    </section>
+
+    <footer>
+        <p>© 2026 Railway Reservation | DevOps Project</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
